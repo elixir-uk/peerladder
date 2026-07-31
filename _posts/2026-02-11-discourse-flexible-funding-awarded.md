@@ -8,7 +8,9 @@ timeToRead:     2 Min Read
 comments:       false
 ---
 
-[![Funding awarded – DisCouRSE Flexible Fund]({{ 'img/posts/discourse-funding.webp' | relative_url }})]({{ 'img/posts/discourse-funding.webp' | relative_url }})
+<a class="post_feature_img" href="{{ 'img/posts/discourse-funding.webp' | relative_url }}">
+  <img src="{{ 'img/posts/discourse-funding.webp' | relative_url }}" alt="Funding awarded – DisCouRSE Flexible Fund">
+</a>
 
 <!-- excerpt-start -->
 PeerLadder has been awarded funding through the **DisCouRSE Flexible Fund** to pilot a new peer-mentoring initiative supporting leadership development among underrepresented digital Research Technical Professionals (dRTPs).

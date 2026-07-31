@@ -9,7 +9,9 @@ timeToRead:     2 Min Read
 comments:       false
 ---
 
-[![Our first cohort]({{ 'img/posts/cohort-recruited.webp' | relative_url }})]({{ 'img/posts/cohort-recruited.webp' | relative_url }})
+<a class="post_feature_img" href="{{ 'img/posts/cohort-recruited.webp' | relative_url }}">
+  <img src="{{ 'img/posts/cohort-recruited.webp' | relative_url }}" alt="Our first cohort">
+</a>
 
 <!-- excerpt-start -->
 PeerLadder has officially begun – we've recruited our full cohort of fellows and the programme is now under way.

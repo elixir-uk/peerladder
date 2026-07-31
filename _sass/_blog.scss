@@ -245,8 +245,13 @@
   overflow: hidden;
   cursor: pointer;
 
+  // Uniform card image: every card shows the same 16:9 shape regardless of the
+  // source image's orientation. object-fit: cover centre-crops so portrait and
+  // landscape photos alike fill the box and the grid stays perfectly aligned.
   img {
-    max-width: 100%;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
     display: block;
   }
   .grid_post_content {
@@ -295,6 +300,25 @@
 /*=========== Start blog_area css ==========*/
 .blog_area {
   padding: 100px 0 120px;
+}
+// Feature image at the top of a single post. Fixed 16:9 box so every post opens
+// with the same shape whatever the source image's orientation. object-fit:
+// contain shows the whole image (portrait posters are never cropped), centred on
+// a subtle theme-aware panel that fills the letterbox space for narrow images.
+.post_feature_img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 0 0 30px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: rgba(var(--color-text-rgb), 0.05);
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
 }
 .blog_single_item {
   // Constrain inline content images (e.g. the Markdown lead image, which

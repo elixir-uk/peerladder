@@ -8,7 +8,9 @@ timeToRead:     2 Min Read
 comments:       false
 ---
 
-[![The PeerLadder poster presented at ELIXIR All Hands Europe]({{ 'img/posts/elixir-all-hands-poster.webp' | relative_url }})](https://doi.org/10.5281/zenodo.20733716)
+<a class="post_feature_img" href="https://doi.org/10.5281/zenodo.20733716">
+  <img src="{{ 'img/posts/elixir-all-hands-poster.webp' | relative_url }}" alt="The PeerLadder poster presented at ELIXIR All Hands Europe">
+</a>
 
 *The PeerLadder poster – [view or download it on Zenodo](https://doi.org/10.5281/zenodo.20733716).*
 

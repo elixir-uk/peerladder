@@ -9,7 +9,9 @@ timeToRead:     2 Min Read
 comments:       false
 ---
 
-[![The PSDI & Royce Materials Data Summit under way in the Nancy Rothwell Building, University of Manchester]({{ 'img/posts/2026-07-30-psdi-conference-1.webp' | relative_url }})]({{ 'img/posts/2026-07-30-psdi-conference-1.webp' | relative_url }})
+<a class="post_feature_img" href="{{ 'img/posts/2026-07-30-psdi-conference-1.webp' | relative_url }}">
+  <img src="{{ 'img/posts/2026-07-30-psdi-conference-1.webp' | relative_url }}" alt="The PSDI & Royce Materials Data Summit under way in the Nancy Rothwell Building, University of Manchester">
+</a>
 
 PeerLadder leads, Saskia Lawson-Tovey and Xenia Perez Sitja, travelled to Manchester for the [PSDI & Royce Materials Data Summit](https://indico.stfc.ac.uk/event/1893/), held on 29–31 July 2026 and jointly hosted by the [Physical Sciences Data Infrastructure (PSDI)](https://www.psdi.ac.uk/) and the [Henry Royce Institute](https://www.royce.ac.uk/). They were there to present a PeerLadder poster – and to take the programme somewhere new: deeper into the physical sciences and engineering.
 

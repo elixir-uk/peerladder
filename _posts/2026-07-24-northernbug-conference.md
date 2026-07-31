@@ -9,8 +9,8 @@ timeToRead:     1 Min Read
 comments:       false
 ---
 
-<a href="{{ 'img/posts/2026-07-24-northernbug-bradford-1.webp' | relative_url }}" style="display:block;max-width:440px;margin:0 auto 25px;">
-  <img src="{{ 'img/posts/2026-07-24-northernbug-bradford-1.webp' | relative_url }}" alt="Sophia Ahmed beside the PeerLadder poster at the 16th NorthernBUG, University of Bradford" style="width:100%;height:auto;">
+<a class="post_feature_img" href="{{ 'img/posts/2026-07-24-northernbug-bradford-1.webp' | relative_url }}">
+  <img src="{{ 'img/posts/2026-07-24-northernbug-bradford-1.webp' | relative_url }}" alt="Sophia Ahmed beside the PeerLadder poster at the 16th NorthernBUG, University of Bradford">
 </a>
 
 PeerLadder's Xènia Pérez Sitjà was at the [16th NorthernBUG](https://northernbug.github.io/northernbug16), presenting a PeerLadder poster and – wearing her ELIXIR-UK hat – facilitating the opening workshop of the day. Among a room full of new faces, one turned out to be a familiar one – [Sophia Ahmed]({{ '/people/sophia-ahmed/' | relative_url }}), one of PeerLadder's mentees, was among the attendees, and it was a lovely surprise to hear her call out a friendly hello mid-workshop.

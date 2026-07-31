@@ -8,8 +8,8 @@ timeToRead:     1 Min Read
 comments:       false
 ---
 
-<a href="{{ 'img/posts/2026-07-6-ukrn-conference-1.webp' | relative_url }}" style="display:block;max-width:520px;margin:0 auto 25px;">
-  <img src="{{ 'img/posts/2026-07-6-ukrn-conference-1.webp' | relative_url }}" alt="Saskia Lawson-Tovey discussing the PeerLadder poster at the UKRN conference in Manchester" style="width:100%;height:auto;">
+<a class="post_feature_img" href="{{ 'img/posts/2026-07-6-ukrn-conference-1.webp' | relative_url }}">
+  <img src="{{ 'img/posts/2026-07-6-ukrn-conference-1.webp' | relative_url }}" alt="Saskia Lawson-Tovey discussing the PeerLadder poster at the UKRN conference in Manchester">
 </a>
 
 Earlier this month, PeerLadder lead Saskia Lawson-Tovey attended the [UK Reproducibility Network’s first conference](https://www.conference.ukrn.org/) in Manchester on 8th and 9th July 2026 to present PeerLadder.
