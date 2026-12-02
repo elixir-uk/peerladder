@@ -23,5 +23,4 @@ Data stewards are a key part of the digital Research Technical Professional (dRT
 </a>
 
 Hearing that demand so clearly, Saskia and Xenia will use the contacts at the conference to explore how PeerLadder's peer-mentoring programme could be applied within CaSDaR, and how it might support the future association for data stewards that the community is now shaping. We will build on [ELIXIR-UK](https://elixiruknode.org/)'s involvement in CaSDaR to take this forward, with Xenia sitting on the CaSDaR Managing Board. Building leadership development into a professional community from the start is an exciting opportunity.
-
 Thank you to CaSDaR for a well-organised and welcoming event, and to everyone who came to the flash talk and stopped by the poster.
